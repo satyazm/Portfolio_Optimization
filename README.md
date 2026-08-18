@@ -1,22 +1,5 @@
 # Markowitz Portfolio Optimizer
 
-<p align="center">
-  <img src="assets/images/dashboard_preview.png" alt="Portfolio optimizer dashboard preview" width="1000" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ares-Infenus/markowitz-portfolio-optimizer/actions/workflows/ci.yml">
-    <img src="https://github.com/Ares-Infenus/markowitz-portfolio-optimizer/actions/workflows/ci.yml/badge.svg" alt="CI Pipeline" />
-  </a>
-  <a href="https://codecov.io/gh/Ares-Infenus/markowitz-portfolio-optimizer">
-    <img src="https://codecov.io/gh/Ares-Infenus/markowitz-portfolio-optimizer/branch/main/graph/badge.svg" alt="Coverage" />
-  </a>
-  <img src="https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white" alt="Python 3.11" />
-  <img src="https://img.shields.io/badge/cvxpy-1.4+-orange" alt="cvxpy" />
-  <img src="https://img.shields.io/badge/streamlit-1.35+-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License" />
-</p>
 
 A production-ready portfolio optimization system that blends quantitative strategies, market data backtests, and an interactive dashboard into one reproducible workflow.
 
